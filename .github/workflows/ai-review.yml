@@ -43,7 +43,6 @@ jobs:
       CODEX_AUTH_JSON: ${{ secrets.CODEX_AUTH_JSON }}
       CURSOR_API_KEY: ${{ secrets.CURSOR_API_KEY }}
     with:
-      tooling-ref: e119ddbc8ba1fe611ed10163b2b2748d5148ab6a # v0.83.12
       blocking: true
       egress-policy: block
       allowed-endpoints-mode: append
