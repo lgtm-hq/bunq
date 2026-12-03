@@ -19,13 +19,13 @@
     "format": "uv run --locked lintro fmt"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@types/node": "26.6.11",
     "markdownlint-cli2": "0.24.2",
-    "oxfmt": "0.75.0",
-    "oxlint": "1.90.0",
-    "prettier": "3.9.10",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
+    "prettier": "3.10.1",
     "typescript": "7.0.2"
   },
   "bunqWorkspace": {
@@ -43,6 +43,6 @@
   },
   "overrides": {
     "katex": "0.19.1",
-    "re2js": "2.9.1"
+    "re2js": "2.10.0"
   }
 }
