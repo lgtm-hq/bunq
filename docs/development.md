@@ -5,7 +5,7 @@ Python and lintro are not dependencies of either published Node package.
 Use the runtime and Bun pins in `package.json` and a Python release allowed
 by `pyproject.toml`. `uv.lock` pins lintro and its Python dependencies;
 `bun.lock` pins the compiler, formatters and other Node development tools.
-The Quality caller pins the released Lintro 0.173.1 container by digest;
+The Quality caller pins the released Lintro 0.184.1 container by digest;
 its release tag and source revision were verified against the registry.
 
 ## First checkout
@@ -178,4 +178,4 @@ root-relative outputs are exempt. Structured reports are written under
 `.lintro/artifacts/json/` for checking the specific tool and diagnostic.
 
 [katex-advisory]: https://github.com/advisories/GHSA-238p-pmpm-9mq7
-[commitlint-plugin]: https://github.com/lgtm-hq/py-lintro/blob/v0.173.1/lintro/tools/commitlint/definition.py
+[commitlint-plugin]: https://github.com/lgtm-hq/py-lintro/blob/v0.184.1/lintro/tools/commitlint/definition.py
