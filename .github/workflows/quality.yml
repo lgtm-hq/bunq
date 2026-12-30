@@ -25,9 +25,9 @@ jobs:
       contents: read
       packages: read
     with:
-      # py-lintro 0.195.0, the locally pinned Lintro; digest cannot be wrapped.
+      # py-lintro 0.195.2, the locally pinned Lintro; digest cannot be wrapped.
       # yamllint disable-line rule:line-length
-      lintro-image: ghcr.io/lgtm-hq/py-lintro@sha256:d3f7bf015a08204b20a78984e50c4781bab7668fa3bfcdb60f897d4fd9169fa9
+      lintro-image: ghcr.io/lgtm-hq/py-lintro@sha256:013193827d5882aadaf29b4622acef26bbe70ecdaec35bb165606e0115997f18
       egress-policy: block
       allowed-endpoints-mode: append
       allowed-endpoints: >-
